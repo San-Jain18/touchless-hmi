@@ -1,0 +1,7 @@
+mediapipe>=0.10.30
+opencv-python>=4.9
+numpy
+scikit-learn
+pandas
+matplotlib
+joblib
